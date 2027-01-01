@@ -17,5 +17,4 @@ void loop() {
   }
   servoPosition = Serial.parseInt();
   servo.write(servoPosition); // ranges from 0 to 180 (east to west)
-
 }
